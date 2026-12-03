@@ -1,6 +1,6 @@
 # Tugas Remedial Bahasa Inggris Kelas XI
 
-Buatlah cerita pendek dalam bahasa Inggris.
+**Buatlah cerita dalam bahasa Inggris.**
 
 ## Ketentuan:
 - Beri judul.
@@ -11,6 +11,6 @@ Buatlah cerita pendek dalam bahasa Inggris.
 - Perhatikan tata bahasa, ejaan, dan tanda baca.
 
 ## Pengumpulan:
-- Tugas ditulis tangan pada kertas sobekan.
+- Tugas ditulis tangan pada kertas folio.
 - Tuliskan nama dan kelas.
 - Kumpulkan di meja saya (Pak Adhit) agar segera bisa diproses.
