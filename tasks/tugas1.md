@@ -1,6 +1,6 @@
 # Tugas Remedial Bahasa Inggris Kelas X
 
-Buatlah cerita dalam bahasa Inggris.
+**Buatlah cerita dalam bahasa Inggris.**
 
 ## Ketentuan:
 - Beri judul.
