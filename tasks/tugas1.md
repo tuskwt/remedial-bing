@@ -1,6 +1,6 @@
 # Tugas Remedial Bahasa Inggris Kelas X
 
-Buatlah cerita pendek dalam bahasa Inggris.
+Buatlah cerita dalam bahasa Inggris.
 
 ## Ketentuan:
 - Beri judul.
@@ -11,6 +11,6 @@ Buatlah cerita pendek dalam bahasa Inggris.
 - Perhatikan tata bahasa dan ejaan.
 
 ## Pengumpulan:
-- Tugas ditulis tangan pada kertas sobekan.
+- Tugas ditulis tangan pada kertas folio.
 - Tuliskan nama dan kelas.
 - Kumpulkan di meja saya (Pak Adhit) agar segera bisa diproses.
