@@ -10,9 +10,10 @@
 - Gunakan kosakata yang sesuai dengan topik yang dipilih.
 - Perhatikan tata bahasa, ejaan, dan tanda baca.
 - **Setiap cerita harus disertai terjemahan lengkap ke bahasa Indonesia.**
+- Tugas remedial yang dikerjakan apabila tidak sesuai ketentuan akan ditolak dan dikembalikan dan harus dilengkapi baru kemudian dikumpulkan ulang.
 
 ## Pengumpulan:
-- Tugas ditulis tangan pada kertas folio.
+- Tugas ditulis tangan pada kertas **folio**.
 - Tuliskan nama dan kelas.
 - Kumpulkan di meja saya (Pak Adhit) agar segera bisa diproses.
 
