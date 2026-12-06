@@ -15,3 +15,6 @@
 - Tugas ditulis tangan pada kertas folio.
 - Tuliskan nama dan kelas.
 - Kumpulkan di meja saya (Pak Adhit) agar segera bisa diproses.
+
+## Batas waktu pengumpulan:
+- **Rabu, 9 Desember 2026 pukul 12:00 WIB.**
