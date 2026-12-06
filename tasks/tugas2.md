@@ -1,6 +1,6 @@
 # Tugas Remedial Bahasa Inggris Kelas XI
 
-**Buatlah cerita dalam bahasa Inggris.**
+**Buatlah TIGA cerita dalam bahasa Inggris.**
 
 ## Ketentuan:
 - Beri judul.
