@@ -1,6 +1,6 @@
 # Tugas Remedial Bahasa Inggris Kelas X
 
-Ada **dua tugas* remedial bahasa Inggris.
+Ada **dua tugas** remedial bahasa Inggris.
  
  ## Tugas 1
  - Kumpulkan catatan dari awal hingga terbaru.
