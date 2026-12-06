@@ -3,7 +3,7 @@
 **Buatlah TIGA cerita dalam bahasa Inggris.**
 
 ## Ketentuan:
-- Beri judul.
+- Beri judul untuk masing-masing.
 - Cerita harus mengandung unsur descriptive text.
 - Deskripsikan orang, tempat, hewan, benda, atau kegiatan.
 - Gunakan **have to** dan/atau **must** minimal 2 kali.
