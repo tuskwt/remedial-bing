@@ -1,6 +1,12 @@
 # Tugas Remedial Bahasa Inggris Kelas X
 
-**Buatlah cerita dalam bahasa Inggris.**
+Ada **dua tugas* remedial bahasa Inggris.
+ 
+ ## Tugas 1
+ - Kumpulkan catatan dari awal hingga terbaru.
+ 
+ ## Tugas 2
+Buatlah cerita pendek dalam bahasa Inggris.
 
 ## Ketentuan:
 - Beri judul.
@@ -11,6 +17,10 @@
 - Perhatikan tata bahasa dan ejaan.
 
 ## Pengumpulan:
-- Tugas ditulis tangan pada kertas folio.
-- Tuliskan nama dan kelas.
-- Kumpulkan di meja saya (Pak Adhit) agar segera bisa diproses.
+- Tugas 1 tidak boleh sesobek kertas. Jika nekat mengumpulkan catatan dengan sesobek kertas akan ditolak.
+- Tugas 2 ditulis tangan pada **kertas folio**. (bukan sesobek kertas pada buku tulis)
+- Pastikan menuliskan nama dan kelas.
+- Apabila sudah selesai, segera kumpulkan di meja saya (Pak Adhit) agar segera bisa dicek dan diproses.
+
+## Batas waktu pengumpulan:
+- **Rabu, 9 Desember 2026 pukul 12:00 WIB.**
